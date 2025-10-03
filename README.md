@@ -1,6 +1,6 @@
 # 🏆 Tech Challenge – Fine-Tuning de LLM Foundation Model (FIAP TC3)
 
-🎥 **Demonstração no YouTube:** [Assista ao vídeo explicativo](https://www.youtube.com/SEU_LINK_AQUI)
+🎥 **Demonstração no YouTube:** [Assista ao vídeo explicativo](https://youtu.be/bJDOJLpYdS4)
 
 ---
 
@@ -61,7 +61,6 @@ TC3_LLM/
 ├── avaliacao/
 │   └── avaliacao_resultados_200.csv
 ├── docs/
-│   ├── Tech Challenge Fibal.docx
 │   └── Tech Challenge Requisitos.pdf
 ├── notebooks/
 │   └── FoundationModel.ipynb
